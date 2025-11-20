@@ -41,7 +41,7 @@ class MainApp extends StatelessWidget {
                 ),
               ),
               Stack(
-                alignment: Alignment.topRight, // Alignment modifié
+                alignment: Alignment.topRight,
                 children: [
                   Container(width: 200, height: 200, color: Colors.blue[100]),
                   Icon(Icons.star, size: 100, color: Colors.amber),
@@ -58,6 +58,16 @@ class MainApp extends StatelessWidget {
                   Icon(Icons.home, color: Colors.blue, size: 40),
                   Icon(Icons.star, color: Colors.amber, size: 40),
                   Icon(Icons.settings, color: Colors.grey, size: 40),
+                  Icon(Icons.thumb_up, color: Colors.green, size: 40),
+                ],
+              ),
+              Column(
+                mainAxisAlignment: MainAxisAlignment.center,
+                crossAxisAlignment: CrossAxisAlignment.center,
+                children: [
+                  Text('Titre principal', style: TextStyle(fontSize: 22)),
+                  SizedBox(height: 20),
+                  Text('Sous-titre ou description'),
                   Icon(Icons.thumb_up, color: Colors.green, size: 40),
                 ],
               ),
